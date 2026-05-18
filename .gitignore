@@ -1,0 +1,35 @@
+# Build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Debug / MSVC
+*.pdb
+*.ilk
+*.exp
+*.log
+
+# Coverage / profiling
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+
+# Build directories
+build/
+bin/
+dist/
+
+# Editor / OS
+.vscode/
+.vs/
+*.code-workspace
+.DS_Store
+Thumbs.db
