@@ -31,6 +31,12 @@ make
 make test
 ```
 
+## Publikasi
+
+Rujukan publikasi terkait:
+
+- https://doi.org/10.1109/ICCED68324.2025.11324550
+
 ## Catatan
 
 - Project ini untuk kebutuhan belajar/riset; belum diaudit keamanan maupun side-channel.
